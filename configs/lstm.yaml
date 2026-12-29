@@ -1,0 +1,14 @@
+model:
+  name: lstm
+  hidden: 64
+  layers: 2
+  dropout: 0.2
+data:
+  path: data/solar_new.csv
+  use_weather: true   # false: только история выработки, календарь и номер станции
+train:
+  epochs: 20
+  batch_size: 128
+  lr: 5.0e-4
+  weight_decay: 1.0e-2
+  patience: 6
